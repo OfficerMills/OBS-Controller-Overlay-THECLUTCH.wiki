@@ -15,8 +15,8 @@
   <a href="https://discord.gg/BQkXttTR4n">
     <img src="https://img.shields.io/badge/Discord-Join%20The%20Clutch-5865F2?style=flat&logo=discord&logoColor=white" alt="Join The Clutch Discord">
   </a>
-  <a href="https://x.com/GregTheClutch">
-    <img src="https://img.shields.io/badge/X-GregTheClutch-000000?style=flat&logo=x&logoColor=white" alt="GregTheClutch on X">
+  <a href="https://x.com/TheClutch_USA">
+    <img src="https://img.shields.io/badge/TheClutch_USA-000000?style=flat&logo=x&logoColor=white" alt="GregTheClutch on X">
   </a>
   <a href="https://www.instagram.com/greghatchette/">
     <img src="https://img.shields.io/badge/Instagram-%40GregHatchette-E4405F?style=flat&logo=instagram&logoColor=white" alt="GregHatchette on Instagram">
@@ -30,14 +30,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OfficerMills/OBS-Controller-Overlay-THECLUTCH/releases/latest">
-    <img src="https://img.shields.io/github/v/release/OfficerMills/OBS-Controller-Overlay-THECLUTCH?style=flat&label=Latest%20Release&logo=github&logoColor=white" alt="Latest Release">
-  </a>
   <a href="https://github.com/OfficerMills/OBS-Controller-Overlay-THECLUTCH/releases">
-    <img src="https://img.shields.io/github/downloads/OfficerMills/OBS-Controller-Overlay-THECLUTCH/total?style=flat&label=Downloads&logo=github&logoColor=white" alt="Total Downloads">
+    <img alt="GitHub Downloads (specific asset, all releases)" src="https://img.shields.io/github/downloads/OfficerMills/OBS-Controller-Overlay-THECLUTCH/TheClutch%20Controller%20Overlay?displayAssetName=false&style=plastic&logo=github&logoSize=auto&label=Downloads&color=%23FFFF00">
+  </a>
+  <a href="https://github.com/OfficerMills/OBS-Controller-Overlay-THECLUTCH/releases/latest">
+    <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/officermills/OBS-Controller-Overlay-THECLUTCH?style=plastic&logo=Github&logoSize=auto&label=Download%20Size&color=%23FFFF00">
+  </a>
+  <a href="https://github.com/OfficerMills/OBS-Controller-Overlay-THECLUTCH/releases/latest">
+    <img alt="GitHub Release" src="https://img.shields.io/github/v/release/officermills/OBS-Controller-Overlay-THECLUTCH?include_prereleases&style=plastic&logo=github&logoSize=auto&label=Latest%20Release&color=%23FFFF00">
   </a>
   <a href="https://github.com/OfficerMills/OBS-Controller-Overlay-THECLUTCH/stargazers">
-    <img src="https://img.shields.io/github/stars/OfficerMills/OBS-Controller-Overlay-THECLUTCH?style=flat&label=Stars&logo=github&logoColor=white" alt="GitHub Stars">
+    <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/officermills/OBS-Controller-Overlay-THECLUTCH?style=plastic&logo=Github&label=Stars&color=%23FFFF00">
   </a>
 </p>
 
